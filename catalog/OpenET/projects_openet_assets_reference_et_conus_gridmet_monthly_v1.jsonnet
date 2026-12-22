@@ -25,7 +25,7 @@ local self_ee_catalog_url = ee_const.ee_catalog_url + basename;
     spatially varying, month-specific correction factors to gridMET reference
     ET to reduce systematic bias relative to quality-controlled agricultural
     weather station data. The weather station data used for bias correction
-    are described by in Dunkerly et al. (2026) and the statistical and
+    are described by Dunkerly et al. (2026) and the statistical and
     spatial mapping methods are described by Volk et al. (2026).
 
     [Additional information](https://etdata.org/methods/)
@@ -55,7 +55,7 @@ local self_ee_catalog_url = ee_const.ee_catalog_url + basename;
       },
       {
         name: 'early',
-        description: 'Number of "early" status daily images used to generate monthly total',
+        description: 'Number of "early" status daily images used to generate monthly total"',
         type: ee_const.var_type.string,
       },
       {
@@ -70,12 +70,12 @@ local self_ee_catalog_url = ee_const.ee_catalog_url + basename;
       },
       {
         name: 'permanent',
-        description: 'Number of "permanent" status daily images used to generate monthly total',
+        description: 'Number of "permanent" status daily images used to generate monthly total"',
         type: ee_const.var_type.string,
       },
       {
         name: 'provisional',
-        description: 'Number of "provisional" status daily images used to generate monthly total',
+        description: 'Number of "provisional" status daily images used to generate monthly total"',
         type: ee_const.var_type.string,
       },
       {
